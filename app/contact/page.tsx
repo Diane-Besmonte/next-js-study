@@ -1,0 +1,16 @@
+import ButtonComponent from "./button"
+
+export default async function Contact() {
+    console.log("Hey is this in the server or client?")
+    
+    const response = await fetch("https://jsonplaceholder.typicode.com/posts")
+    const posts = await response.json()
+    console.log(posts)
+
+    return <div>
+        {" "}
+        <p>This is now the contact page of the website!</p>
+        {" "}
+        <ButtonComponent />
+    </div>
+}
